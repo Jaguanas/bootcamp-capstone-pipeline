@@ -1,4 +1,4 @@
-# devops-bootcamp-pipeline
+# bootcamp-capstone-pipeline
 
 An automated deployment pipeline for a PHP web application, built with GitHub, Concourse CI, Docker-compatible container images and AWS ECS Fargate.
 
@@ -112,8 +112,8 @@ Coordinate infrastructure changes with the team before applying them to shared A
 On the Ubuntu EC2 build server, clone the project and switch to `dev`:
 
 ```bash
-git clone https://github.com/Jaguanas/devops-bootcamp-pipeline.git
-cd devops-bootcamp-pipeline
+git clone https://github.com/Jaguanas/bootcamp-capstone-pipeline.git
+cd bootcamp-capstone-pipeline
 git switch dev
 
 sudo ansible-playbook -i ansible/inventory.ini ansible/configure-build-server.yml
